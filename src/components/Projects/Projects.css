@@ -1,0 +1,168 @@
+/* import React from "react";
+import "./Projects.css";
+function Projects() {
+  return (
+    <div id="Projects">
+    <h1>PROJECTS</h1>
+      <div className="slider">
+     <Card/>   
+     <Card/>   
+        /* #projects{
+          width: 100%;
+          height: 100vh;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 30px;
+        }
+        .slider{
+          width: 90%;
+          height: 300px;
+          display: flex;
+          align-items: center;
+          
+          overflow-x: scroll;
+          overflow-y: hidden;
+          gap: 30px;
+          scrollbar-width: none;
+          padding: 20px;
+        }
+        #para{
+          font-size: 4vmax;
+        background: linear-gradient(to right,rgb(223, 32, 165),white);
+          background-clip: text ;
+          color: transparent;
+        }
+         .slider{
+          display: flex;
+          gap: 20px;
+          align-items: center;
+          justify-content: center;
+          overflow-x: scroll;
+          overflow-y: hidden;
+          
+        }
+        #Projects h1{
+          font-size: 30px;
+          background: linear-gradient(to right,rgb(223, 32, 165),white);
+          background-clip: text ;
+          color: transparent;
+        } */
+         /* #projects{
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 30px;
+}
+
+.slider{
+  width: 90%;
+
+  display: flex;
+  flex-direction: row;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 30px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scrollbar-width: none;
+  padding: 20px;
+}
+
+#para{
+  font-size: 4vmax;
+
+  background: linear-gradient(to right,rgb(223, 32, 165),white);
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+}  */
+
+#projects{
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 40px;
+    padding: 40px 20px;
+}
+
+#para{
+    font-size: 4vmax;
+
+    background: linear-gradient(
+        to right,
+        rgb(223, 32, 165),
+        white
+    );
+
+    background-clip: text;
+    color: transparent;
+
+    text-align: center;
+    font-weight: bold;
+}
+
+.slider{
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 30px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scrollbar-width: none;
+
+    padding: 20px;
+}
+
+.slider::-webkit-scrollbar{
+    display: none;
+}
+
+.projectdesc{
+    width: 80%;
+
+    color: white;
+
+    text-align: center;
+    line-height: 1.8;
+
+    font-size: 1.1rem;
+}
+
+@media (max-width: 900px){
+
+    .slider{
+        justify-content: flex-start;
+    }
+
+    .projectdesc{
+        width: 95%;
+        font-size: 1rem;
+    }
+
+    #para{
+        font-size: 7vmax;
+    }
+}
